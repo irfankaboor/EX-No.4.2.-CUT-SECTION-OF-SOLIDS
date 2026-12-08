@@ -11,8 +11,11 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+
 1.First we should open the fusion 360,then select new to create a new project.
+
 2.We should select the view as front or top or which view we want.
+
 3.Then click create sketch to start our project.
 
 <img width="1042" height="701" alt="image" src="https://github.com/user-attachments/assets/3e25fb39-9e27-4d86-a2b5-ccf1391f4f5c" />
